@@ -1,0 +1,11 @@
+/* Authorized bug-bounty fixture: harmless, text only, collects no data */
+input, button { display: none !important; }
+.message { font-size: 0 !important; }
+.message::before {
+  content: "BUG BOUNTY PoC";
+  display: block; font: bold 28px/1.3 sans-serif; color: #b00020; margin: 10px 0 16px;
+}
+.message::after {
+  content: "This text comes from a foreign stylesheet. The form fields are hidden. An attacker could show a false support number here.";
+  display: block; font: 18px/1.5 sans-serif; color: #222; margin-bottom: 20px;
+}
