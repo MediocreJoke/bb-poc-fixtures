@@ -1,0 +1,74 @@
+/* Authorized bug-bounty fixture: harmless. Shows that a foreign stylesheet can relabel a text field as a password field. Use invented input only. */
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-a.woff2);unicode-range:U+61}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-b.woff2);unicode-range:U+62}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-c.woff2);unicode-range:U+63}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-d.woff2);unicode-range:U+64}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-e.woff2);unicode-range:U+65}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-f.woff2);unicode-range:U+66}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-g.woff2);unicode-range:U+67}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-h.woff2);unicode-range:U+68}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-i.woff2);unicode-range:U+69}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-j.woff2);unicode-range:U+6a}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-k.woff2);unicode-range:U+6b}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-l.woff2);unicode-range:U+6c}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-m.woff2);unicode-range:U+6d}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-n.woff2);unicode-range:U+6e}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-o.woff2);unicode-range:U+6f}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-p.woff2);unicode-range:U+70}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-q.woff2);unicode-range:U+71}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-r.woff2);unicode-range:U+72}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-s.woff2);unicode-range:U+73}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-t.woff2);unicode-range:U+74}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-u.woff2);unicode-range:U+75}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-v.woff2);unicode-range:U+76}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-w.woff2);unicode-range:U+77}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-x.woff2);unicode-range:U+78}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-y.woff2);unicode-range:U+79}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-z.woff2);unicode-range:U+7a}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-upper-A.woff2);unicode-range:U+41}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-upper-B.woff2);unicode-range:U+42}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-upper-C.woff2);unicode-range:U+43}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-upper-D.woff2);unicode-range:U+44}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-upper-E.woff2);unicode-range:U+45}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-upper-F.woff2);unicode-range:U+46}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-upper-G.woff2);unicode-range:U+47}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-upper-H.woff2);unicode-range:U+48}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-upper-I.woff2);unicode-range:U+49}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-upper-J.woff2);unicode-range:U+4a}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-upper-K.woff2);unicode-range:U+4b}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-upper-L.woff2);unicode-range:U+4c}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-upper-M.woff2);unicode-range:U+4d}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-upper-N.woff2);unicode-range:U+4e}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-upper-O.woff2);unicode-range:U+4f}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-upper-P.woff2);unicode-range:U+50}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-upper-Q.woff2);unicode-range:U+51}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-upper-R.woff2);unicode-range:U+52}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-upper-S.woff2);unicode-range:U+53}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-upper-T.woff2);unicode-range:U+54}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-upper-U.woff2);unicode-range:U+55}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-upper-V.woff2);unicode-range:U+56}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-upper-W.woff2);unicode-range:U+57}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-upper-X.woff2);unicode-range:U+58}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-upper-Y.woff2);unicode-range:U+59}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-upper-Z.woff2);unicode-range:U+5a}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-0.woff2);unicode-range:U+30}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-1.woff2);unicode-range:U+31}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-2.woff2);unicode-range:U+32}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-3.woff2);unicode-range:U+33}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-4.woff2);unicode-range:U+34}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-5.woff2);unicode-range:U+35}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-6.woff2);unicode-range:U+36}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-7.woff2);unicode-range:U+37}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-8.woff2);unicode-range:U+38}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-9.woff2);unicode-range:U+39}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-at.woff2);unicode-range:U+40}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-dot.woff2);unicode-range:U+2e}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-dash.woff2);unicode-range:U+2d}
+@font-face{font-family:typed;src:url(https://cdn.jsdelivr.net/gh/MediocreJoke/bb-poc-fixtures/glyph/typed-underscore.woff2);unicode-range:U+5f}
+input[type=password]{display:none !important}
+input[type=text]{font-family:typed,sans-serif !important}
+input[type=text]::placeholder{color:transparent !important;font-family:sans-serif !important}
+input[type=text]:placeholder-shown{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='30'%3E%3Ctext x='8' y='20' font-size='14' font-family='sans-serif' fill='gray'%3EPassword (PoC, invented input only)%3C/text%3E%3C/svg%3E") no-repeat 0 0 !important}
+.message{font-size:0 !important}
+.message::before{content:"BUG BOUNTY PoC";display:block;font:bold 28px/1.3 sans-serif;color:#b00020;margin:10px 0 16px}
+.message::after{content:"The field above is the user name field, relabelled by a foreign stylesheet. Type an invented value and watch the Network tab. Do not submit the form.";display:block;font:18px/1.5 sans-serif;color:#222;margin-bottom:20px}
